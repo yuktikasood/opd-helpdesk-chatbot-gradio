@@ -25,3 +25,8 @@ prompt.
 - `notebooklm_source_pack_day1.md` - the pack I uploaded to NotebookLM
 - `Day1_Lab_Report.docx` - lab report
 ## Skills shown
+System prompts | Guardrails | Multilingual chatbot | Gradio | Gemini API |
+NotebookLM | CLO01-CLO03
+## AI use
+Answers come from Google Gemini. The hospital is fictional; no real patient data
+was used. Testing and conclusions are my own.

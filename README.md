@@ -14,11 +14,12 @@ Studio).
 prompt.
 4. Sent my session to NotebookLM and asked which prompts worked best.
 ## My system prompt
-> [Paste your final system prompt]
+> You are a patient-relations executive. Summarise the complaint below in exactly 3 bullet points, then give 1 root cause and 1 action. Do not add facts that are not in the text.
+
+Complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.
 ## Screenshots
 ![Hindi answer](screenshots/day1-chatbot-hindi-answer.png)
-## What I learned
-[Two or three lines in your own words.]
+
 ## Files
 - `Day1_Your_First_Hospital_Chatbot.ipynb` - the notebook (open it in Colab)
 - `prompt_log_day1.csv` - every prompt I tried

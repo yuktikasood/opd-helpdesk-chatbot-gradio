@@ -1,7 +1,7 @@
 # OPD Help-Desk Chatbot (built with prompts, not code)
 **Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School
 | Day 1
-**Author:** [Your Name]
+**Author:** Yuktika Sood
 ## What it does
 A chatbot for the fictional Sunrise Multispeciality Hospital. It answers OPD
 timings, fees and insurance questions in English, Hindi or Punjabi, refuses

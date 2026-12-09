@@ -18,7 +18,8 @@ prompt.
 
 Complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.
 ## Screenshots
-![Hindi answer](screenshots/day1-chatbot-hindi-answer.png)
+![Hindi answer]<img width="1117" height="703" alt="day1-chatbot-hindi-answer" src="https://github.com/user-attachments/assets/b3199939-17c7-4019-b075-0286a233eddc" />
+
 
 ## Files
 - `Day1_Your_First_Hospital_Chatbot.ipynb` - the notebook (open it in Colab)
